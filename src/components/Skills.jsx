@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import {
   Code2,
@@ -11,12 +12,12 @@ const skillGroups = [
   {
     title: "Programming",
     icon: Code2,
-    skills: ["Java", "Python", "JavaScript"]
+    skills: ["Java", "OOPs in C++", "JavaScript"]
   },
   {
-    title: "Web Development",
+    title: "Web & App Development",
     icon: Globe,
-    skills: ["HTML", "CSS", "React"]
+    skills: ["Flutter", "HTML"]
   },
   {
     title: "Data Science",
@@ -31,7 +32,7 @@ const skillGroups = [
   {
     title: "Tools & Platforms",
     icon: Wrench,
-    skills: ["Git", "GitHub", "VS Code"]
+    skills: ["Git", "GitHub", "VS Code", "IntelliJ IDEA"]
   }
 ];
 
@@ -39,7 +40,6 @@ export default function Skills() {
   return (
     <section className="skills-section" id="skills">
       <div className="skills-container">
-
         <motion.div
           className="skills-heading"
           initial={{ opacity: 0, y: 25 }}
@@ -47,7 +47,11 @@ export default function Skills() {
           viewport={{ once: true }}
         >
           <p className="section-label">MY TECHNICAL EXPERTISE</p>
-          <h2>Skills & <span>Technologies</span></h2>
+
+          <h2>
+            Skills & <span>Technologies</span>
+          </h2>
+
           <p>
             Technologies and tools I'm learning and using
             to build practical projects.
@@ -82,7 +86,6 @@ export default function Skills() {
             );
           })}
         </div>
-
       </div>
     </section>
   );
