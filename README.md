@@ -2,7 +2,7 @@
 
 Welcome to my personal developer portfolio! This website showcases my skills, projects, education, and interests in software development, data science, and generative AI.
 
-🌐 **Live Portfolio:**https://gaurishportfolio-rho.vercel.app
+🌐 **Live Portfolio:**https://gaurish-portfolio-iota.vercel.app
 
 ## About Me
 
